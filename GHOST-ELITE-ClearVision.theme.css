@@ -1,0 +1,31 @@
+/**
+ * @name GHOST ELITE – ClearVision
+ * @author GHOST ELITE
+ * @version 1.0.0
+ * @description Dark Division 2 theme with the official GHOST ELITE banner.
+ * @source https://github.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN.
+ */
+
+/* ClearVision v7 base */
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+
+/* GHOST ELITE colors and wallpaper */
+:root {
+  --main-color: #ff7900;
+  --hover-color: #ff9a24;
+  --success-color: #43b581;
+  --danger-color: #ed4245;
+  --online-color: #43b581;
+  --idle-color: #faa61a;
+  --dnd-color: #ed4245;
+  --streaming-color: #593695;
+  --background-image: url("https://raw.githubusercontent.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN./main/ghost-elite-banner-q35.jpg");
+  --background-shading-percent: 55%;
+  --background-position: center;
+  --background-size: cover;
+  --background-attachment: fixed;
+  --background-filter: blur(0px);
+  --text-normal: #f2f2f2;
+  --text-muted: #b7b7b7;
+}
