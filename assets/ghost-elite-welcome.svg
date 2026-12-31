@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c11"/><stop offset=".6" stop-color="#202a33"/><stop offset="1" stop-color="#090d12"/></linearGradient><linearGradient id="a"><stop stop-color="#ffb34e"/><stop offset="1" stop-color="#d85d1b"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><circle cx="900" cy="270" r="300" fill="#f07828" opacity=".09"/>
+<path d="M0 560 440 0h90L110 675H0zm930 0L1180 250v125L1040 675H930z" fill="#2b3540" opacity=".7"/>
+<path d="M0 610 480 0h8L20 675H0z" fill="url(#a)"/>
+<g transform="translate(815 120) scale(1.05)"><path d="M130 0 240 45 226 240Q210 350 130 400 50 350 34 240L20 45Z" fill="#101820" stroke="#e7782d" stroke-width="7"/><path d="M72 160 105 137h50l33 23-17 72-41 30-41-30z" fill="#d8dde0"/><path d="M83 177h84l-12 32H95z" fill="#101820"/><path d="M98 185h18v7H98zm37 0h18v7h-18z" fill="#f28a36"/></g>
+<text x="90" y="190" fill="#f5f2ed" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="4">WILLKOMMEN</text>
+<text x="95" y="270" fill="#f28a36" font-family="Arial,sans-serif" font-size="57" font-weight="900" letter-spacing="5">BEI GHOST ELITE</text>
+<path d="M95 315h620" stroke="#e7782d" stroke-width="4"/>
+<text x="96" y="390" fill="#e4e8eb" font-family="Arial,sans-serif" font-size="30">Schön, dass du da bist, Agent!</text>
+<text x="96" y="445" fill="#b9c2ca" font-family="Arial,sans-serif" font-size="23">Zusammenhalt • Respekt • Teamwork</text>
+<text x="96" y="535" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="34" font-weight="800">KEINER BLEIBT ZURÜCK.</text>
+<text x="98" y="585" fill="#f28a36" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">THE DIVISION 2  |  DEUTSCHE CLAN-COMMUNITY</text>
+</svg>
