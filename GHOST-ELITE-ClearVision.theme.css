@@ -1,8 +1,8 @@
 /**
- * @name GHOST ELITE – SHD Orange
+ * @name GHOST ELITE CLAN – SHD Orange
  * @author GHOST ELITE
  * @version 1.2.0
- * @description Black and SHD-orange ClearVision theme for the GHOST ELITE CLAN.
+ * @description Black and SHD-orange ClearVision theme for the GHOST ELITE CLAN. Clan-only branding.
  * @source https://github.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN.
  */
 
@@ -21,7 +21,7 @@
   --dnd-color: #ed4245;
   --streaming-color: #593695;
 
-  --background-image: url("https://raw.githubusercontent.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN./main/ghost-elite-banner-q35.jpg");
+  --background-image: url("https://raw.githubusercontent.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN./main/assets/ghost-elite-server-banner.svg");
   --background-position: center center;
   --background-size: cover;
   --background-attachment: fixed;
