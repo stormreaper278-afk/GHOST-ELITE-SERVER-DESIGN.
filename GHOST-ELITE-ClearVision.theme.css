@@ -1,8 +1,8 @@
 /**
- * @name GHOST ELITE – ClearVision
+ * @name GHOST ELITE – SHD Orange
  * @author GHOST ELITE
- * @version 1.1.0
- * @description Dark Division 2 theme with the official GHOST ELITE banner.
+ * @version 1.2.0
+ * @description Black and SHD-orange ClearVision theme for the GHOST ELITE CLAN.
  * @source https://github.com/stormreaper278-afk/GHOST-ELITE-SERVER-DESIGN.
  */
 
@@ -10,7 +10,7 @@
 @import url("https://clearvision.github.io/ClearVision-v7/main.css");
 @import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
 
-/* GHOST ELITE: darker wallpaper, readable interface, SHD orange accents */
+/* GHOST ELITE: black surfaces, strong SHD orange, readable text */
 :root {
   --main-color: #ff7900;
   --hover-color: #ff9a24;
@@ -30,4 +30,37 @@
 
   --text-normal: #f2f2f2;
   --text-muted: #b7b7b7;
+}
+
+/* Orange category headings with fine SHD-style divider lines */
+[class*="containerDefault"] [class*="name"] {
+  transition: color 160ms ease, text-shadow 160ms ease;
+}
+
+[class*="containerDefault"] [class*="name"]:hover {
+  color: #ff9a24;
+  text-shadow: 0 0 7px rgba(255, 121, 0, 0.38);
+}
+
+/* Channel list: dark hover and orange active-channel accent */
+[class*="wrapper"][class*="modeSelected"],
+[class*="wrapper"][class*="modeSelected"] [class*="content"] {
+  background: linear-gradient(90deg, rgba(255, 121, 0, 0.24), rgba(255, 121, 0, 0.06)) !important;
+  border-left: 2px solid #ff7900;
+}
+
+[class*="wrapper"]:hover [class*="content"] {
+  background-color: rgba(255, 121, 0, 0.10);
+}
+
+/* Keep ordinary channel labels readable while using SHD orange for category text */
+[class*="containerDefault"] [class*="icon"] {
+  color: #ff861a;
+  filter: drop-shadow(0 0 2px rgba(255, 121, 0, 0.30));
+}
+
+/* Orange accent for server navigation and selected controls */
+button:hover,
+[class*="selected"] {
+  --interactive-accent: #ff861a;
 }
